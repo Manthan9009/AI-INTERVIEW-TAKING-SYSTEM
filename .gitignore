@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Python environments & caches
+venv/
+.venv/
+djangoaiservice/.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment secrets
+.env
+.env.local
+djangoaiservice/.env
+
+# Local databases & runtime uploads
+*.sqlite3
+*.db
+uploads/*
+!uploads/.gitkeep
+
+# Build & logs
+dist/
+frontend/dist/
+build/
+*.log
